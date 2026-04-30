@@ -40,11 +40,11 @@ mora).
 
 ### Modelo de Gestión Actual
 
-![Modelo Gestión Actual](raw_data\img\modelo_gestion_actual.png)
+![Modelo Gestión Actual](raw_data/img/modelo_gestion_actual.png)
 
 ### Modelo de Gestión Propuesto
 
-![Modelo GEstión Propuesto](raw_data\img\modelo_gestion_propuesto.png)
+![Modelo GEstión Propuesto](raw_data/img/modelo_gestion_propuesto.png)
 
 ## Estructura del proyecto
 
@@ -145,7 +145,7 @@ Se encontró un desbalance moderado:
 
 Se analizó la tasa de la autocur por ciclos para determinar estabilidad temporal.
 
-![Auto Cura por ciclos](raw_data\img\proporcion_autocuro_ciclos.png)
+![Auto Cura por ciclos](raw_data/img/proporcion_autocuro_ciclos.png)
 
 Se concluyé que la tasa se mantiene relativamente estable entre ciclos.
 
@@ -210,7 +210,7 @@ Se revisó las correlaciones con la variable objetivo.
 
 
 
-![Relacion Univariada](raw_data\img\relacion_univariada_y.png)
+![Relacion Univariada](raw_data/img/relacion_univariada_y.png)
 
 
 
@@ -220,7 +220,7 @@ Se concluye y como era de esperarse que las variables asociadas con el históric
 
 Detectar redundancia de variables y posibles problemas de multicolinealidad.
 
-![Correlación](raw_data\img\corr_mtrz.png)
+![Correlación](raw_data/img/corr_mtrz.png)
 
 Se evidencia que las variables provenientes de una misma familia de variables tienden a estar muy correlacionadas. Este elemento es clave para el análisis de la importancia de variables.
 
@@ -264,7 +264,7 @@ Se obtuvo un valor de auc = 0.7991
 
 #### Importancia de variables 
 
-![Importancia de variables](raw_data\img\feature_importance.png)
+![Importancia de variables](raw_data/img/feature_importance.png)
 
 Se evidencia que las variables más importantes son las relacionadas con el histórico de mora.
 
@@ -272,7 +272,7 @@ Se evidencia que las variables más importantes son las relacionadas con el hist
 
 Se utilizó Shap para entender las relaciones de las variables con los umbrales de decisiones y la variable respuesta.
 
-![SHAP](raw_data\img\expli_shap.png)
+![SHAP](raw_data/img/expli_shap.png)
 
 
 ## Entrenamiento del modelo con todos los datos
